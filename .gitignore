@@ -1,0 +1,11 @@
+backend/.env
+backend/__pycache__/
+backend/**/__pycache__/
+backend/**/*.pyc
+extension/node_modules/
+extension/dist/
+extension/_metadata/
+node_modules/
+.pytest_cache/
+*.log
+*.zip

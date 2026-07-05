@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>岗位申请表 - AI 科技公司</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family: -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif; background:#f0f2f5; padding:20px; }
+  .container { max-width:700px; margin:0 auto; background:#fff; border-radius:12px; padding:32px; box-shadow:0 2px 12px rgba(0,0,0,0.08); }
+  h1 { font-size:22px; margin-bottom:4px; }
+  .sub { color:#666; font-size:13px; margin-bottom:24px; }
+  .section { margin-bottom:24px; }
+  .section-title { font-size:15px; font-weight:600; color:#1a1a1a; border-bottom:2px solid #4f46e5; padding-bottom:6px; margin-bottom:14px; }
+  .row { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:12px; }
+  .row.single { grid-template-columns:1fr; }
+  .field { display:flex; flex-direction:column; }
+  .field label { font-size:13px; font-weight:500; color:#333; margin-bottom:4px; }
+  .field label .req { color:#e53e3e; }
+  .field input, .field select, .field textarea {
+    padding:8px 12px; border:1px solid #d1d5db; border-radius:6px; font-size:13px;
+    font-family:inherit; transition:border-color .2s;
+  }
+  .field input:focus, .field select:focus, .field textarea:focus {
+    outline:none; border-color:#4f46e5; box-shadow:0 0 0 3px rgba(79,70,229,0.1);
+  }
+  .field textarea { resize:vertical; min-height:80px; }
+  .checkbox-group { display:flex; flex-wrap:wrap; gap:8px; margin-top:4px; }
+  .checkbox-group label { display:flex; align-items:center; gap:4px; font-size:13px; font-weight:400; cursor:pointer; }
+  .skills-tags { display:flex; flex-wrap:wrap; gap:8px; }
+  .edu-entry, .exp-entry { background:#f9fafb; padding:12px; border-radius:8px; margin-bottom:8px; border:1px dashed #d1d5db; }
+  .btn-row { display:flex; gap:12px; justify-content:flex-end; margin-top:24px; padding-top:20px; border-top:1px solid #e5e7eb; }
+  button { padding:10px 24px; border-radius:8px; font-size:14px; font-weight:600; cursor:pointer; border:none; }
+  .btn-submit { background:#4f46e5; color:#fff; }
+  .btn-submit:hover { background:#4338ca; }
+  .btn-reset { background:#fff; color:#666; border:1px solid #d1d5db; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>AI 算法工程师 - 岗位申请表</h1>
+  <p class="sub">请如实填写以下信息，* 为必填项</p>
+
+  <!-- Personal Info -->
+  <div class="section">
+    <div class="section-title">基本信息</div>
+    <div class="row">
+      <div class="field"><label><span class="req">*</span> 姓名</label><input type="text" placeholder="请输入姓名" value="张明远"></div>
+      <div class="field"><label><span class="req">*</span> 性别</label><select><option value="">请选择</option><option selected>男</option><option>女</option></select></div>
+    </div>
+    <div class="row">
+      <div class="field"><label><span class="req">*</span> 出生日期</label><input type="date"></div>
+      <div class="field"><label><span class="req">*</span> 手机号码</label><input type="tel" placeholder="请输入手机号" value="138-0000-1234"></div>
+    </div>
+    <div class="row single">
+      <div class="field"><label><span class="req">*</span> 电子邮箱</label><input type="email" placeholder="请输入邮箱" value="zhangmingyuan@example.com"></div>
+    </div>
+    <div class="row">
+      <div class="field"><label>现居城市</label><input type="text" placeholder="城市" value="北京"></div>
+      <div class="field"><label>期望城市</label><input type="text" placeholder="期望工作城市"></div>
+    </div>
+  </div>
+
+  <!-- Education -->
+  <div class="section">
+    <div class="section-title">教育背景</div>
+    <div class="edu-entry">
+      <div class="row">
+        <div class="field"><label><span class="req">*</span> 最高学历</label><select><option value="">请选择</option><option>博士</option><option selected>硕士</option><option>本科</option><option>大专</option></select></div>
+        <div class="field"><label><span class="req">*</span> 毕业院校</label><input type="text" placeholder="学校名称" value="清华大学"></div>
+      </div>
+      <div class="row">
+        <div class="field"><label><span class="req">*</span> 专业</label><input type="text" placeholder="专业名称" value="计算机学院"></div>
+        <div class="field"><label>毕业年份</label><input type="text" placeholder="如 2023" value="2023"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Work Experience -->
+  <div class="section">
+    <div class="section-title">工作经历</div>
+    <div class="exp-entry">
+      <div class="row">
+        <div class="field"><label>最近公司</label><input type="text" placeholder="公司名称" value="字节跳动"></div>
+        <div class="field"><label>职位</label><input type="text" placeholder="职位名称" value="高级算法工程师"></div>
+      </div>
+      <div class="row">
+        <div class="field"><label>入职时间</label><input type="text" placeholder="如 2023-07" value="2023"></div>
+        <div class="field"><label>离职时间</label><input type="text" placeholder="如 2025-06 或 至今" value="至今"></div>
+      </div>
+      <div class="row single">
+        <div class="field"><label>工作描述</label><textarea placeholder="请简述主要职责和成就">在抖音推荐团队负责推荐模型优化；项目包括点击率提升18个点、多模态内容理解、分布式训练平台搭建，并带过三名实习生。</textarea></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Skills -->
+  <div class="section">
+    <div class="section-title">技能与专长</div>
+    <div class="row single">
+      <div class="field"><label>编程语言</label>
+        <div class="checkbox-group">
+          <label><input type="checkbox" value="Python" checked> Python</label>
+          <label><input type="checkbox" value="Java"> Java</label>
+          <label><input type="checkbox" value="C++" checked> C++</label>
+          <label><input type="checkbox" value="JavaScript"> JavaScript</label>
+          <label><input type="checkbox" value="Go"> Go</label>
+          <label><input type="checkbox" value="Rust" checked> Rust</label>
+          <label><input type="checkbox" value="SQL"> SQL</label>
+        </div>
+      </div>
+    </div>
+    <div class="row single">
+      <div class="field"><label>AI/ML 框架</label>
+        <div class="checkbox-group">
+          <label><input type="checkbox" value="PyTorch" checked> PyTorch</label>
+          <label><input type="checkbox" value="TensorFlow"> TensorFlow</label>
+          <label><input type="checkbox" value="Transformers" checked> Transformers</label>
+          <label><input type="checkbox" value="LangChain" checked> LangChain</label>
+          <label><input type="checkbox" value="CUDA"> CUDA</label>
+          <label><input type="checkbox" value="JAX"> JAX</label>
+        </div>
+      </div>
+    </div>
+    <div class="row single">
+      <div class="field"><label>其他技能</label><textarea placeholder="其他相关技能、证书、语言能力等" rows="3">Kubernetes、Docker；英语论文阅读能力；ACM 亚洲区银牌；C1 驾照。</textarea></div>
+    </div>
+  </div>
+
+  <!-- Additional -->
+  <div class="section">
+    <div class="section-title">其他信息</div>
+    <div class="row">
+      <div class="field"><label>期望薪资</label><input type="text" placeholder="如 30k-50k" value="45k以上，具体面议"></div>
+      <div class="field"><label>最快到岗时间</label><select><option value="">请选择</option><option>随时</option><option selected>一周内</option><option>一个月内</option><option>待定</option></select></div>
+    </div>
+    <div class="row single">
+      <div class="field"><label>个人简介 / 自我评价</label><textarea placeholder="请简要介绍自己" rows="3">清华大学计算机学院硕士，现任字节跳动高级算法工程师，方向为推荐系统、多模态内容理解和大规模模型训练部署。熟悉 Python、C++、PyTorch、Transformers、LangChain、Kubernetes 与 Docker。</textarea></div>
+    </div>
+  </div>
+
+  <div class="btn-row">
+    <button class="btn-reset" onclick="this.closest('form')?.reset()">重置</button>
+    <button class="btn-submit" onclick="alert('表单已提交！（测试页面，数据未发送）')">提交申请</button>
+  </div>
+</div>
+</body>
+</html>

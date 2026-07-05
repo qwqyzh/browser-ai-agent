@@ -1,0 +1,14 @@
+.git
+.gitignore
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/.pytest_cache/
+backend/.env
+extension/node_modules/
+extension/dist/
+extension/_metadata/
+node_modules/
+Trajectory/
+*.zip
+*.log

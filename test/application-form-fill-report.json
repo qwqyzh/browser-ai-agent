@@ -1,0 +1,123 @@
+{
+  "can_auto_fill": false,
+  "can_partially_fill": true,
+  "form_field_count": 33,
+  "filled_count": 24,
+  "skipped_count": 2,
+  "required_unfilled": [
+    "出生日期"
+  ],
+  "missing_from_resume": [
+    "出生日期：简历只写了 97 年，缺少月日，无法可靠填写 date 字段",
+    "期望城市：简历没有明确说明"
+  ],
+  "filled": [
+    {
+      "label": "姓名",
+      "value": "张明远"
+    },
+    {
+      "label": "性别",
+      "value": "男"
+    },
+    {
+      "label": "手机号码",
+      "value": "138-0000-1234"
+    },
+    {
+      "label": "电子邮箱",
+      "value": "zhangmingyuan@example.com"
+    },
+    {
+      "label": "现居城市",
+      "value": "北京"
+    },
+    {
+      "label": "最高学历",
+      "value": "硕士"
+    },
+    {
+      "label": "毕业院校",
+      "value": "清华大学"
+    },
+    {
+      "label": "专业",
+      "value": "计算机学院"
+    },
+    {
+      "label": "毕业年份",
+      "value": "2023"
+    },
+    {
+      "label": "最近公司",
+      "value": "字节跳动"
+    },
+    {
+      "label": "职位",
+      "value": "高级算法工程师"
+    },
+    {
+      "label": "入职时间",
+      "value": "2023"
+    },
+    {
+      "label": "离职时间",
+      "value": "至今"
+    },
+    {
+      "label": "工作描述",
+      "value": "在抖音推荐团队负责推荐模型优化；项目包括点击率提升18个点、多模态内容理解、分布式训练平台搭建，并带过三名实习生。"
+    },
+    {
+      "label": "编程语言",
+      "value": "Python"
+    },
+    {
+      "label": "编程语言",
+      "value": "C++"
+    },
+    {
+      "label": "编程语言",
+      "value": "Rust"
+    },
+    {
+      "label": "AI/ML 框架",
+      "value": "PyTorch"
+    },
+    {
+      "label": "AI/ML 框架",
+      "value": "Transformers"
+    },
+    {
+      "label": "AI/ML 框架",
+      "value": "LangChain"
+    },
+    {
+      "label": "其他技能",
+      "value": "Kubernetes、Docker；英语论文阅读能力；ACM 亚洲区银牌；C1 驾照。"
+    },
+    {
+      "label": "期望薪资",
+      "value": "45k以上，具体面议"
+    },
+    {
+      "label": "最快到岗时间",
+      "value": "一周内"
+    },
+    {
+      "label": "个人简介 / 自我评价",
+      "value": "清华大学计算机学院硕士，现任字节跳动高级算法工程师，方向为推荐系统、多模态内容理解和大规模模型训练部署。熟悉 Python、C++、PyTorch、Transformers、LangChain、Kubernetes 与 Docker。"
+    }
+  ],
+  "skipped": [
+    {
+      "label": "出生日期",
+      "reason": "简历未提供可靠值"
+    },
+    {
+      "label": "期望城市",
+      "reason": "简历未提供可靠值"
+    }
+  ],
+  "output_html": "D:\\System's Data\\Desktop\\浏览器插件\\browser-ai-agent\\test\\application-form.filled.html"
+}
